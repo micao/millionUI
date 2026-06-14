@@ -1,0 +1,4 @@
+# to lint this directory, we need eslint support for typescript,
+# but it seems to require an eslint version >=5, so a complete
+# upgrade would be needed first
+src/webApps
